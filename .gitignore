@@ -1,0 +1,11 @@
+# Ignore datasets
+data/
+
+# Ignore trained models
+model/*.h5
+
+# Ignore virtual env
+venv/
+
+# Ignore cache
+__pycache__/
